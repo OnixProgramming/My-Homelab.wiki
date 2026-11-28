@@ -199,3 +199,4 @@ This is because Docker modifies firewall rules directly to handle published port
 Before exposing services outside the local network, we need to understand how Docker's port publishing and firewall rules interact.
 
 For now, we will avoid publicly exposing services until we have configured and verified the necessary firewall protections.
+
