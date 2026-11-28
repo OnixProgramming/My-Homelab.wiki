@@ -97,3 +97,5 @@ What this command does:
 - -n — displays numeric addresses and ports instead of resolving names.
 This tells us which services are listening for incoming connections.
 
+We can then use `sudo docker ps --format "table {{.Names}}\t{{.Ports}}"` to display Docker's published ports, which is particularly important because Docker networking doesn't always follow UFW's normal filtering behavior.
+
