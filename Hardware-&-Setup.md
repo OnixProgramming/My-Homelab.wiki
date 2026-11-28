@@ -1,15 +1,42 @@
-### Hardware
-This project is starting with an old Acer Predator Helios 300 Laptop.
+# Hardware
 
-This laptop model has a GTX1060 + i7-8750H with 16GB of RAM.
+This homelab is initially being deployed on an older Acer Predator Helios 300 laptop repurposed as a dedicated server.
 
-### Operating System Setup
-I chose to use Debian 13.8.0 as a netinst iso file via Rufus and a 32GB USB drive to overwrite the OS.
-The setup is more or less very straightforward through each step as a first-time Debian user. One of the only problems was having to look up which interface to select during the installation phase for internet access.
+Device: Acer Predator Helios 300
 
-I chose to use the graphical interface for setup and a CLI-only server setup as the OS.
-* To do this you have to unselect the **GNOME** and **Debian desktop Environment** options, then select **SSH Server** and **Standard system utilities**.
+CPU: Intel Core i7-8750H
 
-### Setup TLDR:
-- Device: Acer Predator Helios 300; GTX1060, i7-8750H, 16GB
-- OS: Debian 13.8.0 Linux Server/No Desktop GUI
+GPU: NVIDIA GeForce GTX 1060
+
+RAM: 16GB
+
+Role: Self-hosted services and infrastructure lab
+
+The laptop is being repurposed to provide a dedicated environment for deploying, configuring, and managing self-hosted applications and infrastructure services.
+
+# Operating System Installation
+**OS Selection**
+
+I chose Debian 13.8.0 as the operating system for this homelab. Debian provides a stable Linux environment suitable for server administration, self-hosted services, containerization, and infrastructure management.
+
+The installation was performed using the Debian Netinst ISO, written to a 32GB USB drive using Rufus. The existing operating system was overwritten during installation.
+
+## Installation Process
+
+The installation process was relatively straightforward, even as a first-time Debian user. One of the initial challenges was identifying the correct network interface during the installation process to establish network connectivity.
+
+I opted to use the graphical installer while configuring the system as a CLI-only server.
+
+During the software selection phase, I made the following selections:
+
+🔴Unchecked: Debian desktop environment 
+
+🔴Unchecked: GNOME
+
+🟢Checked: SSH server
+
+🟢Checked: Standard system utilities
+
+This gives you a minimal server installation without a graphical desktop environment, while retaining the standard system administration tools and SSH capability.
+
+
