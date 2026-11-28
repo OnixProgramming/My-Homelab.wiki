@@ -1,4 +1,4 @@
-## Package Management
+# Package Management
 
 Debian uses APT (Advanced Package Tool) to manage software packages, allowing users to install, update, remove, and maintain software directly from configured repositories.
 
